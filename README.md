@@ -2,7 +2,6 @@
 This is week 4 of half life.
 my project includes a 7-segment display, a microcontroller, and a button. upon a single button press, it will pick a random number from 0- 9 and display it. This can be used for many fun games.
 <img width="1263" height="673" alt="Screenshot 2026-10-28 185259" src="https://github.com/user-attachments/assets/8aca64d2-2940-4981-ac3b-baf24a723671" />
-<img width="777" height="905" alt="Screenshot 2026-11-10 191527" src="https://github.com/user-attachments/assets/20a4fac7-f618-4dfb-9c1d-028d9c790815" />
 
 
 ESP32-C3,1,Seeed,$4.99,$4.99,https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html

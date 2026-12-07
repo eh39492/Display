@@ -1,6 +1,10 @@
 # Display
 This is week 4 of half life.
 my project includes a 7-segment display, a microcontroller, and a button. upon a single button press, it will pick a random number from 0- 9 and display it. This can be used for many fun games.
+
+# WHY
+I chose to make this for week 4 of half life because it was a relatively simple display setup without being super hard or really boring, like an LED display (which can be cool in large but not in a set of 5)
+i made it with a lot of help, but every click and decision was my own.
 <img width="1263" height="673" alt="Screenshot 2026-10-28 185259" src="https://github.com/user-attachments/assets/8aca64d2-2940-4981-ac3b-baf24a723671" />
 <img width="942" height="952" alt="Screenshot 2026-10-31 160630" src="https://github.com/user-attachments/assets/d64ed7e1-c0e4-4e1d-83e6-a2eda7301507" />
 
